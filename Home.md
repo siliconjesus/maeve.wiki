@@ -13,3 +13,5 @@ I've done a bunch of comparisons of different voice modules, for now I'm primari
 ### AI?
 
 The long term plan is to make a meta-interface in intents.  I'm still a LONG way from that, but I played around on api.ai before deciding to do this all in python.  I guess I'm a sadist.  For right now, I'm happy to have some collaborators and get good ideas.
+
+### Design Goals
